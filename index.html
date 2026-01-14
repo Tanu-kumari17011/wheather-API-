@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Rain animation layer -->
+<div id="rain"></div>
+
+<div class="app">
+  <div class="search">
+    <input type="text" id="cityInput" placeholder="Enter city (Jaipur, Tonk)">
+  </div>
+
+  <div class="location" id="location">London, UK</div>
+
+  <div class="circle">
+    <h1 id="temp">--°</h1>
+    <p id="condition">Condition</p>
+    <p id="feels">Feels like --°</p>
+  </div>
+
+  <div class="stats">
+    <div><span>Wind</span><p id="wind"></p></div>
+    <div><span>Pressure</span><p id="pressure"></p></div>
+    <div><span>Humidity</span><p id="humidity"></p></div>
+  </div>
+
+  <div class="stats">
+    <div><span>Cloud</span><p id="cloud"></p></div>
+    <div><span>Visibility</span><p id="visibility"></p></div>
+    <div><span>Day</span><p id="day"></p></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
